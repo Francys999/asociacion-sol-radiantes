@@ -6,7 +6,7 @@ export default function Hero() {
       <div className="absolute inset-0 -z-0 bg-[radial-gradient(circle_at_top_left,rgba(79,70,229,0.14),transparent_38%),radial-gradient(circle_at_bottom_right,rgba(14,165,233,0.12),transparent_36%)]" />
       <div className="container-page relative grid items-center gap-12 lg:grid-cols-[1.05fr_0.95fr]">
         <div>
-          <span className="inline-flex rounded-full border border-indigo-200 bg-indigo-50 px-4 py-2 text-sm font-semibold text-blue-700">
+          <span className="inline-flex rounded-full border border-blue-200 bg-blue-50 px-4 py-2 text-sm font-semibold text-blue-700">
             Comunidad emprendedora organizada
           </span>
           <h1 className="mt-6 max-w-4xl text-4xl font-extrabold tracking-tight text-slate-950 md:text-6xl">
@@ -37,7 +37,7 @@ export default function Hero() {
             </div>
             <div className="mt-6 rounded-2xl bg-blue-500 p-5">
               <p className="text-lg font-semibold">Juntos crecemos más rápido.</p>
-              <p className="mt-2 text-sm text-indigo-50">Una red para aprender, colaborar y dar visibilidad a los emprendimientos.</p>
+              <p className="mt-2 text-sm text-blue-50">Una red para aprender, colaborar y dar visibilidad a los emprendimientos.</p>
             </div>
           </div>
         </div>

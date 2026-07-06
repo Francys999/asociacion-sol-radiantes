@@ -15,7 +15,7 @@ export default function MissionVision() {
         <div className="mt-12 grid gap-6 md:grid-cols-3">
           {siteData.missionVision.map((item) => (
             <article key={item.title} className="rounded-[1.5rem] border border-slate-200 bg-slate-50 p-7 transition hover:-translate-y-1 hover:shadow-lg">
-              <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-2xl bg-indigo-100 text-xl font-bold text-blue-700">
+              <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-2xl bg-blue-100 text-xl font-bold text-blue-700">
                 {item.title.slice(0, 1)}
               </div>
               <h3 className="text-xl font-bold text-slate-950">{item.title}</h3>
