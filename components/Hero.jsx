@@ -3,7 +3,7 @@ import { siteData } from "@/data/siteData";
 export default function Hero() {
   return (
     <section id="inicio" className="relative overflow-hidden bg-white py-20 md:py-28">
-      <div className="absolute inset-0 -z-0 bg-[radial-gradient(circle_at_top_left,rgba(79,70,229,0.14),transparent_38%),radial-gradient(circle_at_bottom_right,rgba(14,165,233,0.12),transparent_36%)]" />
+      <div className="absolute inset-0 -z-0 bg-[radial-gradient(circle_at_top_left,rgba(37,99,235,0.16),transparent_38%),radial-gradient(circle_at_bottom_right,rgba(14,165,233,0.16),transparent_36%)]" />
       <div className="container-page relative grid items-center gap-12 lg:grid-cols-[1.05fr_0.95fr]">
         <div>
           <span className="inline-flex rounded-full border border-blue-200 bg-blue-50 px-4 py-2 text-sm font-semibold text-blue-700">
