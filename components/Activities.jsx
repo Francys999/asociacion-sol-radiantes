@@ -1,0 +1,27 @@
+import { siteData } from "@/data/siteData";
+import SectionTitle from "@/components/SectionTitle";
+
+export default function Activities() {
+  return (
+    <section id="actividades" className="py-20">
+      <div className="container-page">
+        <SectionTitle
+          center
+          eyebrow="Actividades"
+          title="Programas, eventos e iniciativas"
+          description="Esta sección sirve para mostrar que la asociación está activa y genera espacios reales de participación."
+        />
+
+        <div className="mt-12 grid gap-6 md:grid-cols-3">
+          {siteData.activities.map((activity) => (
+            <article key={activity.title} className="rounded-[1.5rem] border border-slate-200 bg-white p-7 card-shadow">
+              <p className="text-sm font-semibold uppercase tracking-[0.2em] text-blue-600">{activity.date}</p>
+              <h3 className="mt-4 text-xl font-bold text-slate-950">{activity.title}</h3>
+              <p className="mt-4 leading-7 text-slate-600">{activity.text}</p>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
