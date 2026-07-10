@@ -18,12 +18,14 @@ export default function Navbar() {
     <header className="sticky top-0 z-50 border-b border-slate-200 bg-white/90 backdrop-blur">
       <nav className="container-page flex h-20 items-center justify-between">
         <a href="#inicio" className="flex items-center gap-3" aria-label="Ir al inicio">
-          <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-blue-600 font-bold text-white">
-            {siteData.shortName.slice(0, 1)}
-          </div>
+          <img
+            src="images/logo.png"
+            alt="Logo de la asociación"
+            className="h-14 w-14 object-contain"
+          />
           <div>
             <p className="text-sm font-semibold leading-tight text-slate-950">{siteData.shortName}</p>
-            <p className="text-xs text-slate-500">Asociación de emprendedores</p>
+            <p className="text-xs text-slate-500">Asociación de Productores y Comerciantes</p>
           </div>
         </a>
 

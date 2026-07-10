@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { siteData } from "@/data/siteData";
 import SectionTitle from "@/components/SectionTitle";
 
@@ -8,12 +9,14 @@ export default function About() {
         <div className="rounded-[2rem] bg-blue-600 p-8 text-white card-shadow">
           <p className="text-sm font-bold uppercase tracking-[0.25em] text-blue-100">Identidad</p>
           <h2 className="mt-4 text-3xl font-bold">{siteData.associationName}</h2>
-          <p className="mt-5 leading-8 text-blue-50">
-            Esta sección puede usar una foto real de la asociación, una imagen de feria, una reunión o una composición visual de emprendedores.
-          </p>
-          <div className="mt-8 rounded-2xl bg-white/10 p-5">
-            <p className="text-sm text-blue-100">Ubicación</p>
-            <p className="text-xl font-semibold">{siteData.location}</p>
+          <div className="mt-5 rounded-lg overflow-hidden">
+            <Image
+              src="/images/foto-quienessomos.png"
+              alt="Foto de la asociación de emprendedores"
+              width={400}
+              height={300}
+              className="w-full h-auto"
+            />
           </div>
         </div>
 
@@ -21,7 +24,7 @@ export default function About() {
           <SectionTitle eyebrow={siteData.about.eyebrow} title={siteData.about.title} />
           <div className="mt-6 space-y-5 text-lg leading-8 text-slate-600">
             {siteData.about.paragraphs.map((paragraph) => (
-              <p key={paragraph}>{paragraph}</p>
+              <p key={paragraph} dangerouslySetInnerHTML={{ __html: paragraph }} />
             ))}
           </div>
         </div>

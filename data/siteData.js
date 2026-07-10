@@ -1,9 +1,9 @@
 export const siteData = {
-  associationName: "Asociación de Emprendedores",
-  shortName: "El Sol Radiante",
-  slogan: "Impulsamos ideas, conectamos emprendedores y fortalecemos el desarrollo local.",
+  associationName: "El Sol Radiante de Chorrillos",
+  shortName: "El Sol Radiante de Chorrillos",
+  slogan: "Fortalecemos a los productores y comerciantes de Chorrillos promoviendo la formalización, el trabajo organizado y el emprendimiento responsable",
   description:
-    "Somos una asociación que promueve el crecimiento de emprendedores mediante capacitación, colaboración, visibilidad y oportunidades de desarrollo.",
+    "Promovemos el desarrollo de productores y comerciantes mediante la formalización, la capacitación, la innovación y la generación de oportunidades de comercialización, contribuyendo al crecimiento económico y social del distrito de Chorrillos",
   ctaPrimary: "Conoce más",
   ctaSecondary: "Contáctanos",
   whatsapp: "51999999999",
@@ -16,10 +16,10 @@ export const siteData = {
   ],
   about: {
     eyebrow: "Quiénes somos",
-    title: "Una comunidad que impulsa el crecimiento emprendedor",
+    title: "Impulsamos el comercio formal y emprendedor en Chorrillos",
     paragraphs: [
-      "La asociación nace con el propósito de reunir a emprendedores, pequeños negocios e iniciativas locales que buscan crecer, formalizarse y generar mayor impacto en su comunidad.",
-      "A través de actividades, talleres, alianzas y espacios de difusión, buscamos fortalecer las capacidades de nuestros asociados y promover una red de apoyo basada en la colaboración y el compromiso.",
+      "Somos una organización legalmente constituida que reúne a productores, comerciantes y emprendedores comprometidos con el desarrollo económico y social del distrito de Chorrillos. Promovemos la producción, la comercialización responsable, la capacitación permanente y el trabajo organizado, fortaleciendo la competitividad de nuestros asociados y generando oportunidades de crecimiento mediante campañas comerciales, ferias y alianzas estratégicas. Nuestro compromiso es impulsar un comercio formal, transparente e innovador que beneficie tanto a nuestros asociados como a la comunidad.",
+      "<strong>Fundación:</strong> 1 de abril del 2023"
     ],
     stats: [
       { value: "+50", label: "Emprendedores vinculados" },
@@ -30,42 +30,53 @@ export const siteData = {
   missionVision: [
     {
       title: "Misión",
-      text: "Promover el desarrollo de emprendedores mediante capacitación, articulación, orientación y generación de oportunidades que fortalezcan sus negocios.",
+      icon: "🎯",
+      text: "Somos una organización que representa y fortalece a productores y comerciantes de Chorrillos, promoviendo el comercio formal, la cooperación y el emprendimiento responsable para generar oportunidades de desarrollo económico y social.",
     },
     {
       title: "Visión",
-      text: "Ser una asociación reconocida por impulsar el crecimiento sostenible de los emprendedores y contribuir al desarrollo económico y social de la comunidad.",
+      icon: "🔭",
+      text: "Ser una asociación referente en Chorrillos, reconocida por su gestión transparente, apoyo a la formalización y promoción del emprendimiento, generando oportunidades de crecimiento para sus asociados y contribuyendo al desarrollo del distrito.",
     },
     {
       title: "Valores",
-      text: "Compromiso, colaboración, responsabilidad, innovación, inclusión, transparencia y vocación de servicio.",
+      icon: "💎",
+      text: "La asociación se basa en la honestidad, responsabilidad, respeto, solidaridad y trabajo en equipo, promoviendo una gestión transparente y comprometida con el comercio formal.",
     },
   ],
   whatWeDo: [
     {
-      title: "Capacitaciones y talleres",
-      text: "Organizamos espacios de aprendizaje sobre ventas, marketing, formalización, finanzas básicas y gestión de negocios.",
+      title: "Representación de los asociados",
+      text: " Representar y velar por los derechos e intereses de los asociados ante las entidades públicas y privadas.",
     },
     {
-      title: "Ferias y eventos",
-      text: "Promovemos la participación de emprendedores en ferias, campañas y actividades de exposición comercial.",
+      title: "Gestión institucional",
+      text: "Realizar gestiones y trámites ante las autoridades competentes para obtener autorizaciones, permisos y mejores oportunidades para el desarrollo de las actividades comerciales de los asociados.",
     },
     {
-      title: "Red de contactos",
-      text: "Conectamos emprendedores con aliados, instituciones y otros negocios para generar colaboración y oportunidades.",
+      title: "Organización de campañas comerciales",
+      text: "Coordinar la participación de los asociados en campañas comerciales durante las diferentes temporadas del año, de acuerdo con las necesidades del mercado.",
     },
     {
-      title: "Difusión de emprendimientos",
-      text: "Damos visibilidad a productos, servicios e historias de emprendedores mediante canales digitales y actividades institucionales.",
+      title: "Promoción del comercio formal",
+      text: "Fomentar el cumplimiento de las disposiciones legales, municipales, sanitarias y tributarias, promoviendo una cultura de formalidad y responsabilidad.",
+    },
+    {
+      title: "Participación en ferias y espacios de comercialización",
+      text: " Gestionar y promover la participación de los asociados en ferias, eventos y otros espacios autorizados para la comercialización de sus productos.",
+    },
+    {
+      title: "Fortalecimiento de la organización",
+      text: "Promover la participación, la integración y el trabajo organizado entre los asociados para contribuir al crecimiento y desarrollo de la asociación.",
     },
   ],
   benefits: [
-    "Mayor visibilidad para el emprendimiento",
-    "Participación en actividades y ferias",
-    "Acceso a capacitaciones y charlas",
-    "Networking con otros emprendedores",
-    "Acompañamiento y orientación básica",
-    "Oportunidades de alianzas estratégicas",
+    "Representación y defensa institucional",
+    "Participación en campañas comerciales y espacios de comercialización",
+    "Capacitación para el emprendimiento y la formalización",
+    "Orientación para la gestión de trámites administrativos",
+    "Información y actualización permanente",
+    "Fortalecimiento del trabajo asociativo",
   ],
   activities: [
     {

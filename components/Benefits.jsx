@@ -8,14 +8,14 @@ export default function Benefits() {
         <SectionTitle
           eyebrow="Beneficios"
           title="¿Por qué formar parte de la asociación?"
-          description="La landing también debe motivar a que más emprendedores se interesen en participar y comunicarse."
+          description='Al formar parte de la Asociación de Productores y Comerciantes "El Sol Radiante", los asociados acceden a diversos beneficios orientados a fortalecer su desarrollo personal, productivo, empresarial e institucional.'
           titleClassName="text-white"
           descriptionClassName="text-white"
         />
 
         <div className="grid gap-4 sm:grid-cols-2">
           {siteData.benefits.map((benefit) => (
-            <div key={benefit} className="rounded-2xl border border-white/10 bg-white/10 p-5">
+            <div key={benefit} className="rounded-2xl border border-white/10 bg-white/10 p-5 transition hover:-translate-y-1 hover:shadow-lg">
               <span className="mb-4 flex h-10 w-10 items-center justify-center rounded-full bg-blue-500 font-bold">✓</span>
               <p className="font-semibold text-slate-100">{benefit}</p>
             </div>

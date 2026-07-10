@@ -9,7 +9,7 @@ export default function Hero() {
           <span className="inline-flex rounded-full border border-blue-200 bg-blue-50 px-4 py-2 text-sm font-semibold text-blue-700">
             Comunidad emprendedora organizada
           </span>
-          <h1 className="mt-6 max-w-4xl text-4xl font-extrabold tracking-tight text-slate-950 md:text-6xl">
+          <h1 className="mt-6 max-w-4xl text-4xl font-bold tracking-tight text-slate-950 md:text-4xl">
             {siteData.slogan}
           </h1>
           <p className="mt-6 max-w-2xl text-lg leading-8 text-slate-600 md:text-xl">{siteData.description}</p>
@@ -24,22 +24,12 @@ export default function Hero() {
           </div>
         </div>
 
-        <div className="card-shadow rounded-[2rem] border border-slate-200 bg-white p-5">
-          <div className="rounded-[1.5rem] bg-slate-950 p-6 text-white">
-            <p className="text-sm font-semibold uppercase tracking-[0.25em] text-blue-300">Impacto local</p>
-            <div className="mt-8 grid gap-4">
-              {siteData.about.stats.map((stat) => (
-                <div key={stat.label} className="rounded-2xl border border-white/10 bg-white/10 p-5">
-                  <p className="text-4xl font-bold">{stat.value}</p>
-                  <p className="mt-1 text-sm text-slate-300">{stat.label}</p>
-                </div>
-              ))}
-            </div>
-            <div className="mt-6 rounded-2xl bg-blue-500 p-5">
-              <p className="text-lg font-semibold">Juntos crecemos más rápido.</p>
-              <p className="mt-2 text-sm text-blue-50">Una red para aprender, colaborar y dar visibilidad a los emprendimientos.</p>
-            </div>
-          </div>
+        <div className="card-shadow overflow-hidden rounded-[2rem] border border-slate-200 bg-white p-3">
+          <img
+            src="/images/foto-principal.png"
+            alt="Asociación de emprendedores"
+            className="h-full w-full rounded-[1.5rem] object-cover"
+          />
         </div>
       </div>
     </section>

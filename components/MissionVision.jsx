@@ -9,14 +9,14 @@ export default function MissionVision() {
           center
           eyebrow="Base institucional"
           title="Misión, visión y valores"
-          description="Estos elementos permiten comunicar la identidad de la asociación de manera clara, formal y confiable."
+          description="Conoce los principios que orientan nuestro trabajo como asociación, nuestro propósito con los asociados y la visión que guía nuestro crecimiento en beneficio del comercio formal en Chorrillos."
         />
 
         <div className="mt-12 grid gap-6 md:grid-cols-3">
           {siteData.missionVision.map((item) => (
             <article key={item.title} className="rounded-[1.5rem] border border-slate-200 bg-slate-50 p-7 transition hover:-translate-y-1 hover:shadow-lg">
-              <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-2xl bg-blue-100 text-xl font-bold text-blue-700">
-                {item.title.slice(0, 1)}
+              <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-2xl bg-slate-200 text-xl font-bold text-blue-700">
+                {item.icon}
               </div>
               <h3 className="text-xl font-bold text-slate-950">{item.title}</h3>
               <p className="mt-4 leading-7 text-slate-600">{item.text}</p>
