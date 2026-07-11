@@ -8,7 +8,7 @@ export default function Allies() {
         <SectionTitle
           center
           eyebrow="Aliados"
-          title="Instituciones y organizaciones que pueden respaldar la iniciativa"
+          title="Instituciones y organizaciones que apoyan nuestro crecimiento y desarrollo"
         />
 
         <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">

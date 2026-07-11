@@ -8,7 +8,7 @@ export const siteData = {
   ctaSecondary: "Contáctanos",
   whatsapp: "51999999999",
   email: "contacto@asociacion.org",
-  location: "Perú",
+  location: "Chorrillos",
   socialLinks: [
     { name: "Facebook", url: "https://facebook.com" },
     { name: "Instagram", url: "https://instagram.com" },

@@ -8,7 +8,7 @@ export default function Gallery() {
         <SectionTitle
           eyebrow="Galería"
           title="Momentos que representan nuestra labor"
-          description="Más adelante se pueden reemplazar estos bloques por fotos reales de ferias, reuniones, talleres y productos."
+          description="Conoce algunos de los momentos más importantes de nuestra asociación, como ferias, reuniones, actividades y espacios de participación junto a nuestros asociados."
         />
 
         <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">

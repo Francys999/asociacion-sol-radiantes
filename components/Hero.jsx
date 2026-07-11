@@ -2,7 +2,7 @@ import { siteData } from "@/data/siteData";
 
 export default function Hero() {
   return (
-    <section id="inicio" className="relative overflow-hidden bg-white py-20 md:py-28">
+    <section id="inicio" className="relative overflow-hidden bg-white pt-16 pb-20 md:pt-20 md:pb-28">
       <div className="absolute inset-0 -z-0 bg-[radial-gradient(circle_at_top_left,rgba(37,99,235,0.16),transparent_38%),radial-gradient(circle_at_bottom_right,rgba(14,165,233,0.16),transparent_36%)]" />
       <div className="container-page relative grid items-center gap-12 lg:grid-cols-[1.05fr_0.95fr]">
         <div>
@@ -24,12 +24,17 @@ export default function Hero() {
           </div>
         </div>
 
-        <div className="card-shadow overflow-hidden rounded-[2rem] border border-slate-200 bg-white p-3">
-          <img
-            src="/images/foto-principal.png"
-            alt="Asociación de emprendedores"
-            className="h-full w-full rounded-[1.5rem] object-cover"
-          />
+        <div className="relative overflow-hidden rounded-[2rem] border border-slate-200 bg-gradient-to-br from-sky-500 via-cyan-300 to-indigo-600 p-3 shadow-[0_24px_80px_rgba(15,23,42,0.12)]">
+          <div className="absolute inset-0 opacity-20 bg-[radial-gradient(circle_at_top_left,rgba(255,255,255,0.85),transparent_30%),radial-gradient(circle_at_bottom_right,rgba(59,130,246,0.4),transparent_35%)]" />
+          <div className="absolute left-4 top-4 h-16 w-16 rounded-full border border-white/40 bg-white/10 blur-xl" />
+          <div className="absolute -right-6 bottom-10 h-20 w-20 rounded-full border border-white/30 bg-cyan-200/20 blur-2xl" />
+          <div className="relative overflow-hidden rounded-[1.75rem] bg-slate-100 p-1">
+            <img
+              src="/images/foto-principal.png"
+              alt="Asociación de emprendedores"
+              className="h-full w-full rounded-[1.5rem] object-cover"
+            />
+          </div>
         </div>
       </div>
     </section>

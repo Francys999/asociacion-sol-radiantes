@@ -36,12 +36,10 @@ export default function Navbar() {
             </a>
           ))}
           <a
-            href={`https://wa.me/${siteData.whatsapp}`}
-            target="_blank"
-            rel="noreferrer"
+            href="#nosotros"
             className="rounded-full bg-blue-600 px-5 py-3 text-sm font-semibold text-white transition hover:bg-blue-700"
           >
-            WhatsApp
+            Conócenos
           </a>
         </div>
 

@@ -8,7 +8,7 @@ export default function FAQ() {
         <SectionTitle
           eyebrow="Preguntas frecuentes"
           title="Información rápida para nuevos interesados"
-          description="Ayuda a resolver dudas antes de que una persona se comunique con la asociación."
+          description="Encuentra información útil sobre la asociación, sus actividades y las oportunidades de participación para nuevos interesados."
         />
 
         <div className="space-y-4">

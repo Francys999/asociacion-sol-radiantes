@@ -9,7 +9,7 @@ export default function Activities() {
           center
           eyebrow="Actividades"
           title="Programas, eventos e iniciativas"
-          description="Esta sección sirve para mostrar que la asociación está activa y genera espacios reales de participación."
+          description="Conoce las actividades, campañas, ferias y proyectos que impulsa la asociación para promover la participación de sus miembros, fortalecer sus oportunidades comerciales y contribuir al desarrollo local."
         />
 
         <div className="mt-12 grid gap-6 md:grid-cols-3">
