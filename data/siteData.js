@@ -1,12 +1,12 @@
 export const siteData = {
   associationName: "El Sol Radiante de Chorrillos",
   shortName: "El Sol Radiante de Chorrillos",
-  slogan: "Fortalecemos a los productores y comerciantes de Chorrillos promoviendo la formalización, el trabajo organizado y el emprendimiento responsable",
+  slogan: "Fortalecemos a los productores y comerciantes de Chorrillos",
   description:
-    "Promovemos el desarrollo de productores y comerciantes mediante la formalización, la capacitación, la innovación y la generación de oportunidades de comercialización, contribuyendo al crecimiento económico y social del distrito de Chorrillos",
+    "Promoviendo la formalización, la capacitación y el emprendimiento responsable.",
   ctaPrimary: "Conoce más",
   ctaSecondary: "Contáctanos",
-  whatsapp: "51999999999",
+  whatsapp: "51920236009",
   email: "contacto@asociacion.org",
   location: "Chorrillos",
   socialLinks: [
@@ -18,8 +18,7 @@ export const siteData = {
     eyebrow: "Quiénes somos",
     title: "Impulsamos el comercio formal y emprendedor en Chorrillos",
     paragraphs: [
-      "Somos una organización legalmente constituida que reúne a productores, comerciantes y emprendedores comprometidos con el desarrollo económico y social del distrito de Chorrillos. Promovemos la producción, la comercialización responsable, la capacitación permanente y el trabajo organizado, fortaleciendo la competitividad de nuestros asociados y generando oportunidades de crecimiento mediante campañas comerciales, ferias y alianzas estratégicas. Nuestro compromiso es impulsar un comercio formal, transparente e innovador que beneficie tanto a nuestros asociados como a la comunidad.",
-      "<strong>Fundación:</strong> 1 de abril del 2023"
+      "Somos una organización legalmente constituida que reúne a productores, comerciantes y emprendedores del distrito de Chorrillos."
     ],
     stats: [
       { value: "+50", label: "Emprendedores vinculados" },
@@ -71,12 +70,12 @@ export const siteData = {
     },
   ],
   benefits: [
-    "Representación y defensa institucional",
-    "Participación en campañas comerciales y espacios de comercialización",
-    "Capacitación para el emprendimiento y la formalización",
-    "Orientación para la gestión de trámites administrativos",
-    "Información y actualización permanente",
-    "Fortalecimiento del trabajo asociativo",
+    "Representamos tus intereses ante instituciones y autoridades.",
+    "Participa en campañas comerciales y nuevos espacios de venta.",
+    "Accede a capacitaciones para hacer crecer y formalizar tu negocio.",
+    "Recibe orientación para gestionar tus trámites administrativos.",
+    "Mantente informado sobre oportunidades y temas importantes para tu negocio.",
+    "Conecta y colabora con otros emprendedores de la comunidad.",
   ],
   activities: [
     {

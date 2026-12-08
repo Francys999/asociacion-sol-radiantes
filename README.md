@@ -40,7 +40,6 @@ components/
   Activities.jsx
   Gallery.jsx
   Allies.jsx
-  FAQ.jsx
   Contact.jsx
   Footer.jsx
 data/

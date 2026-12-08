@@ -7,9 +7,11 @@ import Benefits from "@/components/Benefits";
 import Activities from "@/components/Activities";
 import Gallery from "@/components/Gallery";
 import Allies from "@/components/Allies";
-import FAQ from "@/components/FAQ";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
+import Testimonios from "@/components/Testimonios";
+import ProximosEventos from "@/components/ProximosEventos";
+import MapaInteractivo from "@/components/MapaInteractivo";
 
 export default function Home() {
   return (
@@ -21,10 +23,12 @@ export default function Home() {
       <WhatWeDo />
       <Benefits />
       <Activities />
+      <ProximosEventos />
+      <Testimonios />
       <Gallery />
       <Allies />
-      <FAQ />
       <Contact />
+      <MapaInteractivo />
       <Footer />
     </main>
   );
